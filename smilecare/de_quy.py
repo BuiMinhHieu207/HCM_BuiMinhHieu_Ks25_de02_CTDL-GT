@@ -8,10 +8,7 @@ def tong_phut(ds_phut):
 
 
 def la_doi_xung(ma):
-    """Mã giảm giá đối xứng: đọc xuôi và đọc ngược giống nhau thì trả True, ngược lại trả False.
-    Ví dụ: la_doi_xung("SCS") trả True; la_doi_xung("SC") trả False."""
-    # SUA_LOI
-    if len(ma) == 1:
+    if len(ma) <= 1:
         return True
     if ma[0] != ma[-1]:
         return False
